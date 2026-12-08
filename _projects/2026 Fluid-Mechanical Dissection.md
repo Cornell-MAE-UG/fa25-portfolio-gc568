@@ -37,6 +37,7 @@ I worked with ALBERT Zheng and JASON Yang. All three of us took part in the tear
 - **Jason** led the carburetor measurements and the venturi velocity and pressure calculations.
 - **Milly** analyzed the pipe and head losses in the flow path.
 - **Albert** led the venturi's design and the calculations for it. 
+- **Jonathan** led the fuel delivery system.
 - **I** was responsible for the throttle and choke analysis: how the trigger and return spring control the throttle, and how airflow and throat suction change between full throttle and idle.
 
 ## Skills Developed
