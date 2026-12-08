@@ -35,7 +35,8 @@ We checked our incompressible-flow assumption with the Mach number at the throat
 I worked with [ALBERT LAST NAME] and [JASON LAST NAME]. All three of us took part in the teardown.
 
 - **Jason** led the carburetor measurements and the venturi velocity and pressure calculations.
-- **Albert** [HIS PART, e.g. fuel delivery and the diaphragm carburetor].
+- **Milly** analyzed the pipe and head losses in the flow path.
+- **Albert** [HIS PART].
 - **I** was responsible for the throttle and choke analysis: how the trigger and return spring control the throttle, and how airflow and throat suction change between full throttle and idle.
 
 ## Skills Developed
