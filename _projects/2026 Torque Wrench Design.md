@@ -49,7 +49,7 @@ Assumptions: Euler–Bernoulli cantilever, handle fixed at the drive, drive twis
 
 ![Baseline FEM deformation]({{ "/assets/images/torque-baseline-deformation.png" | relative_url }})
 
-FEM results: FEM Max normal stress =110.05 ksi at the drive handle junction; load point deflection 0.47 in
+FEM results: FEM Max normal stress =111.05 ksi at the drive handle junction; load point deflection 0.47 in
 
 ### Baseline model Reflection questions
 
@@ -87,7 +87,7 @@ FEM results: FEM Max normal stress =110.05 ksi at the drive handle junction; loa
 
 ![CAD model, drive and cross-section dimensions]({{ "/assets/images/torque-cad.png" | relative_url }})
 
-Figure 1: The CAD model of the new torque Wrench. Handle cross section: width h=0.45 in (bending direction) x thickness b=0.37 in. Load point L=21 from the center of the drive. The ⅜ in square drive stayed the same with it being 0.5 in tall, centered on the bar's width, and 0.25 in from the back end.
+Figure 1: The CAD model of the new torque Wrench. Handle cross section: width h=0.45 in (bending direction) x thickness b=0.37 in. Load point L=21 from the center of the drive. The ⅜ in square drive stayed the same with it being 0.5 in tall, centered on the bar's width, and 0.813 in from the back end.
 
 ### Loads and Boundary Conditions
 
