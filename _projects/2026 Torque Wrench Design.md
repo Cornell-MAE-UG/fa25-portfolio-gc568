@@ -10,6 +10,9 @@ image: /assets/images/torque-design-normal-stress.png
   window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
 </script>
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>
+  main img { max-width: 100%; height: auto; display: block; margin: 1rem auto; }
+</style>
 
 MAE 3270 (Mechanics of Materials) final design project, Fall 2026: design a non-ratcheting, 3/8 in drive, horizontally indicating torque wrench rated for 600 in-lbf.
 
