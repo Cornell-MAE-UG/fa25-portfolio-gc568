@@ -43,7 +43,11 @@ Assumptions: Euler–Bernoulli cantilever, handle fixed at the drive, drive twis
 
 ### FEM Model
 
+![Baseline FEM loads and boundary conditions]({{ "/assets/images/torque-baseline-boundary-conditions.png" | relative_url }})
+
 ![Baseline FEM normal stress]({{ "/assets/images/torque-baseline-normal-stress.png" | relative_url }})
+
+![Baseline FEM deformation]({{ "/assets/images/torque-baseline-deformation.png" | relative_url }})
 
 FEM results: FEM Max normal stress =110.05 ksi at the drive handle junction; load point deflection 0.47 in
 
