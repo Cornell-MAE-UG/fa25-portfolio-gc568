@@ -145,3 +145,5 @@ To find knowledge on manufacturing this tool, engineering handbooks are very use
 **4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career**
 
 I think lifelong learning is essential for engineers because the knowledge acquired in school only provides a foundation for solving real-world engineering problems. Even in a simple torque wrench, there are many considerations which include material choice, economics, and safety. As technology like AI evolves, we must be quick to recognize the limitations of our own knowledge and willing to adapt. Throughout my career, I envision myself approaching continuously learning by taking on projects and responsibilities outside my comfort zone.
+
+Worked with Albert Zheng (az487)
