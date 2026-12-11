@@ -4,6 +4,7 @@ title: "System Dynamics: The Heart of Gold"
 description: Control inputs for an artificial heart (MAE 3260 final group project)
 technologies: [State-Space Modeling, Block Diagrams, Closed-Loop Control, Windkessel Model]
 image: /assets/images/Figure2_Block_Diagram.png
+imagestyle: "max-width: 650px; display: block; margin: 0 auto;"
 imagealt: Closed-loop block diagram with LVAD pump speed as the control input
 ---
 
@@ -20,7 +21,7 @@ The body controls blood pressure with the baroreflex, a feedback loop. Barorecep
 
 I used the two-element Windkessel model, which works like an RC circuit: blood pressure acts as voltage, blood flow as current, the stretchy arteries as a capacitor C, and the small vessels as a resistor R.
 
-![Windkessel model as an RC circuit]({{ "/assets/images/Figure1_Windkessel_RC.png" | relative_url }})
+<img src="{{ "/assets/images/Figure1_Windkessel_RC.png" | relative_url }}" alt="Windkessel model as an RC circuit" style="width: 100%; max-width: 550px; height: auto; display: block; margin: 1em auto;">
 
 Conservation of volume gives C dP/dt = Q_in − P/R, a first-order system with time constant RC and steady-state pressure P = R·Q_in. This shows pressure can be controlled by changing either R or Q_in.
 
